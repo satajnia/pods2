@@ -1,0 +1,472 @@
+```html
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Minimum Viable Pod (MVP) — Resilient Biomimetic Habitat Network</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap');
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    .font-mono-tech {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .grid-bg {
+      background-image: radial-gradient(rgba(45, 212, 191, 0.14) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased selection:bg-teal-500 selection:text-slate-950 overflow-x-hidden">
+
+  <!-- Sticky Top Navigation Bar -->
+  <header class="sticky top-0 z-50 bg-slate-950/90 backdrop-blur-md border-b border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-3 min-w-0 group">
+        <!-- Geometric Dome / Frustum-Cone Emblem -->
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-teal-500/20 to-sky-500/20 border border-teal-400/40 flex items-center justify-center shrink-0 group-hover:border-teal-300 transition">
+          <svg class="w-5 h-5 text-teal-300" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M4 20 C4 10, 28 10, 28 20" stroke-linecap="round" />
+            <line x1="6" y1="20" x2="26" y2="20" />
+            <line x1="8" y1="23.5" x2="24" y2="23.5" />
+            <line x1="10" y1="27" x2="22" y2="27" />
+            <line x1="16" y1="9" x2="16" y2="27" stroke-dasharray="2 2" />
+          </svg>
+        </div>
+        <div class="truncate">
+          <span class="font-extrabold tracking-tight text-sm sm:text-base text-white block truncate">MINIMUM VIABLE POD</span>
+          <span class="font-mono-tech text-[10px] text-teal-400 uppercase tracking-widest block">Resilient Biomimetic Habitat</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-xs font-semibold text-slate-300">
+        <a href="#pillars" class="hover:text-teal-300 transition">Three Pillars</a>
+        <a href="#biomes" class="hover:text-teal-300 transition">4-Biome Network</a>
+        <a href="#share" class="hover:text-teal-300 transition">Share Oasis</a>
+      </nav>
+
+      <a href="https://satajnia.github.io/Biomimetic-Pod-Habitat-Network---MVP-3D-Simulation/" target="_blank" rel="noopener noreferrer"
+         class="bg-gradient-to-r from-teal-500 to-sky-500 hover:from-teal-400 hover:to-sky-400 active:scale-95 transition text-slate-950 font-bold text-xs sm:text-sm px-3.5 py-2 rounded-xl shadow-lg shadow-teal-500/20 flex items-center gap-1.5 shrink-0">
+        <span>3D Simulation</span>
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M7 7h10v10" />
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section id="top" class="relative grid-bg border-b border-slate-800/80 overflow-hidden">
+    <!-- Subtle Ambient Glow -->
+    <div class="pointer-events-none absolute -top-32 left-1/2 -translate-x-1/2 w-[680px] h-[340px] bg-teal-600/20 blur-[120px] rounded-full"></div>
+
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 pt-12 pb-14 sm:pt-20 sm:pb-20 relative">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <!-- Left Executive Copy -->
+        <div class="lg:col-span-8">
+          <div class="inline-flex items-center gap-2 border border-teal-400/35 bg-teal-950/70 text-teal-300 font-mono-tech text-[11px] sm:text-xs px-3 py-1.5 rounded-full uppercase tracking-wider mb-6">
+            <span class="w-2 h-2 rounded-full bg-teal-400 animate-pulse"></span>
+            OPEN ARCHITECTURE &amp; ENGINEERING PORTFOLIO · ED. 2026
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.1] mb-4">
+            MINIMUM VIABLE POD <span class="text-transparent bg-clip-text bg-gradient-to-r from-teal-300 to-sky-300">(MVP)</span>
+          </h1>
+
+          <h2 class="text-lg sm:text-2xl font-semibold text-teal-200/95 mb-5 leading-snug">
+            A 12-Level Terraced Biomimetic Oasis: Mission-Critical Resilience Made Affordable
+          </h2>
+
+          <p class="text-slate-300 text-sm sm:text-base lg:text-lg leading-relaxed max-w-2xl mb-8">
+            Democratizing mission-critical engineering for everyday resilient living. Unlike resource-heavy ultra-luxury landmarks built for a privileged few, the MVP Pod unifies pressurized ETFE microclimates, net-positive solar tracking, closed-loop water circularity, and Men-Shin seismic isolation into a replicable, bankable community habitat engineered for a <strong class="text-white">200+ year service life</strong>.
+          </p>
+
+          <!-- Primary & Secondary CTAs -->
+          <div class="flex flex-wrap items-center gap-3">
+            <a href="https://satajnia.github.io/Biomimetic-Pod-Habitat-Network---MVP-3D-Simulation/" target="_blank" rel="noopener noreferrer"
+               class="w-full sm:w-auto justify-center bg-gradient-to-r from-teal-400 to-sky-400 hover:from-teal-300 hover:to-sky-300 active:scale-95 transition text-slate-950 font-extrabold text-sm px-6 py-3.5 rounded-xl shadow-xl shadow-teal-500/25 flex items-center gap-2">
+              <span>Launch 3D Simulation</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+
+            <a href="https://satajnia.github.io/Pods1-Technical-Memorandum/" target="_blank" rel="noopener noreferrer"
+               class="w-full sm:w-auto justify-center bg-slate-900 hover:bg-slate-800 border border-slate-700 hover:border-teal-400/50 transition text-slate-100 font-semibold text-sm px-5 py-3.5 rounded-xl flex items-center gap-2">
+              <span>Engineering Memo v3.0</span>
+              <span class="text-teal-400 font-mono-tech text-xs">↗</span>
+            </a>
+
+            <a href="https://satajnia.github.io/pods1-Economical-Memo/" target="_blank" rel="noopener noreferrer"
+               class="w-full sm:w-auto justify-center bg-slate-900 hover:bg-slate-800 border border-slate-700 hover:border-sky-400/50 transition text-slate-100 font-semibold text-sm px-5 py-3.5 rounded-xl flex items-center gap-2">
+              <span>VPO &amp; Economic Dossier</span>
+              <span class="text-sky-400 font-mono-tech text-xs">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Architectural Blueprint SVG Diagram -->
+        <div class="lg:col-span-4">
+          <div class="bg-slate-900/90 border border-teal-500/25 rounded-2xl p-5 shadow-2xl">
+            <div class="flex items-center justify-between text-[11px] font-mono-tech text-slate-400 mb-3">
+              <span>SECTION · POD-01 MVP</span>
+              <span class="text-teal-400">Ø 105.0 m · H +48.5 m</span>
+            </div>
+            <svg viewBox="0 0 320 230" class="w-full h-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Outer Pressurized ETFE Dome -->
+              <path d="M22 185 C22 52, 298 52, 298 185" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4 3" />
+              <path d="M28 185 C28 62, 292 62, 292 185" stroke="#2dd4bf" stroke-width="1.5" />
+              <!-- Mobile PV Sunflower Arc -->
+              <path d="M95 72 Q160 44 225 72" stroke="#facc15" stroke-width="3.5" stroke-linecap="round" />
+              <text x="160" y="38" fill="#fde047" font-size="9" font-family="monospace" text-anchor="middle">AI MOBILE PV SUNFLOWER (600 kWp)</text>
+              <!-- Central Misting & Prismatic Mast -->
+              <line x1="160" y1="62" x2="160" y2="195" stroke="#5eead4" stroke-width="2" />
+              <ellipse cx="160" cy="195" rx="34" ry="5" fill="#0284c7" fill-opacity="0.45" stroke="#38bdf8" stroke-width="1.2" />
+              <!-- Stepped Frustum-Cone Rings (12 Levels) -->
+              <rect x="82" y="102" width="156" height="8" rx="2" fill="#0f766e" stroke="#5eead4" stroke-width="1" />
+              <rect x="72" y="114" width="176" height="8" rx="2" fill="#0f766e" stroke="#5eead4" stroke-width="1" />
+              <rect x="62" y="126" width="196" height="8" rx="2" fill="#0f766e" stroke="#5eead4" stroke-width="1" />
+              <rect x="52" y="138" width="216" height="8" rx="2" fill="#0f766e" stroke="#5eead4" stroke-width="1" />
+              <!-- Level 3 Proximity Retail Ring -->
+              <rect x="44" y="150" width="232" height="9" rx="2" fill="#0369a1" stroke="#38bdf8" stroke-width="1.2" />
+              <!-- Levels 0-2 Terraced Parking -->
+              <rect x="34" y="163" width="252" height="9" rx="2" fill="#1e293b" stroke="#94a3b8" stroke-width="1" />
+              <rect x="26" y="176" width="268" height="9" rx="2" fill="#1e293b" stroke="#94a3b8" stroke-width="1" />
+              <!-- Men-Shin Seismic Base Isolation Layer -->
+              <line x1="18" y1="195" x2="302" y2="195" stroke="#475569" stroke-width="2" />
+              <text x="160" y="213" fill="#94a3b8" font-size="8.5" font-family="monospace" text-anchor="middle">MEN-SHIN SEISMIC ISOLATION · 4m TERRACED GARDENS</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Key Headline Metrics Strip (4 Cards) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-12">
+        <div class="bg-slate-900/90 border border-slate-800 hover:border-teal-500/40 transition rounded-2xl p-5">
+          <div class="text-xs uppercase tracking-wider text-slate-400 font-semibold mb-1.5">Terraced Frustum-Cone Footprint</div>
+          <div class="font-mono-tech text-xl sm:text-2xl font-bold text-teal-300">12 Levels · Ø 105 m</div>
+          <div class="text-xs text-slate-400 mt-1.5">+16,400 m² indoor daylight gardens</div>
+        </div>
+
+        <div class="bg-slate-900/90 border border-slate-800 hover:border-teal-500/40 transition rounded-2xl p-5">
+          <div class="text-xs uppercase tracking-wider text-slate-400 font-semibold mb-1.5">Mixed-Use Community Program</div>
+          <div class="font-mono-tech text-xl sm:text-2xl font-bold text-white">176 VPO + 7 Retail</div>
+          <div class="text-xs text-slate-400 mt-1.5">11,700 m² upper area · 517 parking bays</div>
+        </div>
+
+        <div class="bg-slate-900/90 border border-slate-800 hover:border-sky-500/40 transition rounded-2xl p-5">
+          <div class="text-xs uppercase tracking-wider text-slate-400 font-semibold mb-1.5">Circular Resource Autonomy</div>
+          <div class="font-mono-tech text-xl sm:text-2xl font-bold text-sky-300">+520 MWh/yr · 92% H₂O</div>
+          <div class="text-xs text-slate-400 mt-1.5">Net-positive energy &amp; greywater loop</div>
+        </div>
+
+        <div class="bg-slate-900/90 border border-slate-800 hover:border-teal-500/40 transition rounded-2xl p-5">
+          <div class="text-xs uppercase tracking-wider text-slate-400 font-semibold mb-1.5">Turnkey Investment &amp; Lifespan</div>
+          <div class="font-mono-tech text-xl sm:text-2xl font-bold text-teal-300">€37.87M (€215k/Unit)</div>
+          <div class="text-xs text-slate-400 mt-1.5">200+ yr UHPFRC design life · 14-mo build</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== THE THREE PILLARS SECTION ==================== -->
+  <section id="pillars" class="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20">
+    <div class="max-w-3xl mb-10">
+      <div class="font-mono-tech text-xs text-teal-400 uppercase tracking-widest mb-2">Interactive Project Architecture</div>
+      <h2 class="text-2xl sm:text-4xl font-extrabold text-white tracking-tight mb-3">
+        Three Pillars of the Minimum Viable Pod
+      </h2>
+      <p class="text-slate-400 text-sm sm:text-base leading-relaxed">
+        Explore the complete pre-feasibility ecosystem directly in your browser. Each live deployment below addresses spatial experience, engineering compliance, and bankable unit economics.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+
+      <!-- PILLAR 01: VISUAL & SPATIAL EXPERIENCE -->
+      <article class="bg-slate-900 border border-slate-800 hover:border-teal-400/60 transition rounded-2xl p-6 sm:p-7 flex flex-col justify-between shadow-xl group">
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-5">
+            <span class="font-mono-tech text-xs font-bold px-2.5 py-1 rounded-md bg-teal-500/15 text-teal-300 border border-teal-500/30">
+              PILLAR 01 · VISUAL &amp; SPATIAL
+            </span>
+            <svg class="w-6 h-6 text-teal-400" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z" />
+              <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
+              <line x1="12" y1="22.08" x2="12" y2="12" />
+            </svg>
+          </div>
+
+          <h3 class="text-xl font-extrabold text-white mb-3 group-hover:text-teal-300 transition">
+            Interactive 3D Habitat Simulation
+          </h3>
+
+          <p class="text-slate-400 text-sm leading-relaxed mb-5">
+            Real-time WebGL architectural twin allowing orbital inspection, cutaway views, solar tracking tests, and a step-free First-Person walk from grade 0.0 m to the +35.2 m crown.
+          </p>
+
+          <ul class="space-y-2.5 text-xs sm:text-sm text-slate-300 mb-7">
+            <li class="flex items-start gap-2.5">
+              <span class="text-teal-400 font-bold mt-0.5">✓</span>
+              <span><strong>12 Stepped Rings:</strong> Continuous 4 m open-air perimeter gardens across all residential and parking decks.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-teal-400 font-bold mt-0.5">✓</span>
+              <span><strong>AI Mobile PV Sunflower:</strong> 2,400 m² articulated solar sail gliding along dome ribs for +35% yield.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-teal-400 font-bold mt-0.5">✓</span>
+              <span><strong>First-Person Step-Free Walk:</strong> Navigate the 8 m helical boulevard-ramp with zero stairs or elevators.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-teal-400 font-bold mt-0.5">✓</span>
+              <span><strong>4 Connected Biomes:</strong> Switch live between Rock, Sand, Lake, and Sea deployment environments.</span>
+            </li>
+          </ul>
+        </div>
+
+        <a href="https://satajnia.github.io/Biomimetic-Pod-Habitat-Network---MVP-3D-Simulation/" target="_blank" rel="noopener noreferrer"
+           class="w-full justify-center bg-teal-600 hover:bg-teal-500 active:scale-95 transition text-white font-bold text-sm py-3.5 px-4 rounded-xl shadow-lg shadow-teal-900/40 flex items-center gap-2">
+          <span>Open Live Web App</span>
+          <span class="font-mono-tech">↗</span>
+        </a>
+      </article>
+
+      <!-- PILLAR 02: ENGINEERING & COMPLIANCE -->
+      <article class="bg-slate-900 border border-slate-800 hover:border-sky-400/60 transition rounded-2xl p-6 sm:p-7 flex flex-col justify-between shadow-xl group">
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-5">
+            <span class="font-mono-tech text-xs font-bold px-2.5 py-1 rounded-md bg-sky-500/15 text-sky-300 border border-sky-500/30">
+              PILLAR 02 · ENGINEERING &amp; CODES
+            </span>
+            <svg class="w-6 h-6 text-sky-400" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+            </svg>
+          </div>
+
+          <h3 class="text-xl font-extrabold text-white mb-3 group-hover:text-sky-300 transition">
+            Comprehensive Technical Memorandum (v3.0)
+          </h3>
+
+          <p class="text-slate-400 text-sm leading-relaxed mb-5">
+            7-page A4 engineering dossier establishing extreme structural, fire, acoustic, climatic, and electromagnetic compliance for multigenerational critical infrastructure.
+          </p>
+
+          <ul class="space-y-2.5 text-xs sm:text-sm text-slate-300 mb-7">
+            <li class="flex items-start gap-2.5">
+              <span class="text-sky-400 font-bold mt-0.5">✓</span>
+              <span><strong>Seismic &amp; Fire:</strong> Eurocode 8 / Men-Shin base isolation (&gt;8.5 M<sub>w</sub>), Euroclass A1 materials &amp; EV Water Mist.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-sky-400 font-bold mt-0.5">✓</span>
+              <span><strong>Extreme Cold (-30 °C):</strong> 5-layer pressurized ETFE cushions with warm-air active de-icing (EN 1991-1-3).</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-sky-400 font-bold mt-0.5">✓</span>
+              <span><strong>Shielded Telecoms &amp; Lightning:</strong> IEC 62305 Level I cage, zero-RF indoor FTTR + Li-Fi, RFoG &amp; TETRA DAS.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-sky-400 font-bold mt-0.5">✓</span>
+              <span><strong>Print-Ready A4 PDF:</strong> One-click export formatted directly for architectural &amp; engineering review boards.</span>
+            </li>
+          </ul>
+        </div>
+
+        <a href="https://satajnia.github.io/Pods1-Technical-Memorandum/" target="_blank" rel="noopener noreferrer"
+           class="w-full justify-center bg-sky-600 hover:bg-sky-500 active:scale-95 transition text-white font-bold text-sm py-3.5 px-4 rounded-xl shadow-lg shadow-sky-900/40 flex items-center gap-2">
+          <span>Open Live Web App</span>
+          <span class="font-mono-tech">↗</span>
+        </a>
+      </article>
+
+      <!-- PILLAR 03: PROGRAM & BANKABILITY -->
+      <article class="bg-slate-900 border border-slate-800 hover:border-emerald-400/60 transition rounded-2xl p-6 sm:p-7 flex flex-col justify-between shadow-xl group">
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-5">
+            <span class="font-mono-tech text-xs font-bold px-2.5 py-1 rounded-md bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
+              PILLAR 03 · VPO &amp; BANKABILITY
+            </span>
+            <svg class="w-6 h-6 text-emerald-400" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+
+          <h3 class="text-xl font-extrabold text-white mb-3 group-hover:text-emerald-300 transition">
+            VPO Housing, Retail &amp; Economic Dossier
+          </h3>
+
+          <p class="text-slate-400 text-sm leading-relaxed mb-5">
+            6-page A4 financial feasibility &amp; social housing schedule proving how off-site prefabrication delivers high-resilience homes at regulated VPO prices.
+          </p>
+
+          <ul class="space-y-2.5 text-xs sm:text-sm text-slate-300 mb-7">
+            <li class="flex items-start gap-2.5">
+              <span class="text-emerald-400 font-bold mt-0.5">✓</span>
+              <span><strong>4 Regulated VPO Typologies:</strong> 176 units from 45 m² (VPO-A) to 90 m² PRM accessible (VPO-D).</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-emerald-400 font-bold mt-0.5">✓</span>
+              <span><strong>600 m² Proximity Services:</strong> Level-3 dental clinic, hair salon, physiotherapy, bio-market &amp; coworking.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-emerald-400 font-bold mt-0.5">✓</span>
+              <span><strong>Interactive Financial Explorer:</strong> Switch live between CAPEX, VPO Sale, Build-to-Rent &amp; 517 Parking bays.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-emerald-400 font-bold mt-0.5">✓</span>
+              <span><strong>Bankable Returns:</strong> 7.43% VPO sale ROI or 5.68% unlevered Yield on Cost in Hybrid BTR mode.</span>
+            </li>
+          </ul>
+        </div>
+
+        <a href="https://satajnia.github.io/pods1-Economical-Memo/" target="_blank" rel="noopener noreferrer"
+           class="w-full justify-center bg-emerald-600 hover:bg-emerald-500 active:scale-95 transition text-white font-bold text-sm py-3.5 px-4 rounded-xl shadow-lg shadow-emerald-900/40 flex items-center gap-2">
+          <span>Open Live Web App</span>
+          <span class="font-mono-tech">↗</span>
+        </a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ==================== 4-BIOME DEPLOYMENT MATRIX ==================== -->
+  <section id="biomes" class="border-y border-slate-800/80 bg-slate-900/50 py-14">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+        <div>
+          <div class="font-mono-tech text-xs text-teal-400 uppercase tracking-widest mb-1.5">Modular Multi-Climate Scalability</div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">4-Biome Tangent Deployment Matrix</h2>
+        </div>
+        <p class="text-xs sm:text-sm text-slate-400 max-w-md">
+          One standardized superstructure adapts its foundation and thermal envelope across four extreme planetary environments—standalone or linked in a tangent network.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="bg-slate-950 border border-slate-800 rounded-xl p-5">
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-mono-tech text-xs font-bold text-amber-300 uppercase">01 · Rock &amp; Alpine</span>
+            <span class="text-xs text-slate-500 font-mono-tech">-30 °C</span>
+          </div>
+          <div class="text-sm font-bold text-white mb-1.5">Anchored Micropiles &amp; De-Icing</div>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Deep bedrock micropiles paired with 750 Pa pressurized 5-layer ETFE cushions and warm-air snow shedding.
+          </p>
+        </div>
+
+        <div class="bg-slate-950 border border-slate-800 rounded-xl p-5">
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-mono-tech text-xs font-bold text-orange-300 uppercase">02 · Sand &amp; Arid</span>
+            <span class="text-xs text-slate-500 font-mono-tech">+52 °C</span>
+          </div>
+          <div class="text-sm font-bold text-white mb-1.5">Cellular Mat &amp; +520 MWh Surplus</div>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Compensated cellular foundation slab, Low-E solar shading, adiabatic mist cooling, and 92% greywater recovery.
+          </p>
+        </div>
+
+        <div class="bg-slate-950 border border-slate-800 rounded-xl p-5">
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-mono-tech text-xs font-bold text-teal-300 uppercase">03 · Lake &amp; Wetland</span>
+            <span class="text-xs text-slate-500 font-mono-tech">Hydro</span>
+          </div>
+          <div class="text-sm font-bold text-white mb-1.5">Damped Lacustrine Piles</div>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            EN 1.4462 duplex steel piles with closed-loop geothermal heat exchange and natural phytoremediation buffers.
+          </p>
+        </div>
+
+        <div class="bg-slate-950 border border-slate-800 rounded-xl p-5">
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-mono-tech text-xs font-bold text-sky-300 uppercase">04 · Sea &amp; Offshore</span>
+            <span class="text-xs text-slate-500 font-mono-tech">IALA</span>
+          </div>
+          <div class="text-sm font-bold text-white mb-1.5">AI-Ballasted Semi-Submersible</div>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Active hydraulic ballast caissons canceling wave pitch/roll, integrated desalination, and marine navigation beacons.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SHARE & INVESTOR OUTREACH STRIP ==================== -->
+  <section id="share" class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+    <div class="bg-gradient-to-r from-teal-950/80 via-slate-900 to-sky-950/80 border border-teal-500/30 rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+      <div class="max-w-xl">
+        <div class="font-mono-tech text-xs text-teal-300 uppercase tracking-wider mb-1">Single-Link Executive Gateway</div>
+        <h3 class="text-lg sm:text-xl font-extrabold text-white mb-1.5">Share the Complete MVP Oasis</h3>
+        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+          Send a single link to architects, structural engineers, municipal housing agencies, or infrastructure funds to explore the 3D simulation, engineering codes, and financial model in seconds.
+        </p>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-3 w-full md:w-auto">
+        <button id="copy-link-btn" type="button"
+                class="w-full sm:w-auto justify-center bg-white hover:bg-teal-50 active:scale-95 transition text-slate-950 font-bold text-sm px-5 py-3 rounded-xl shadow-lg flex items-center gap-2 cursor-pointer">
+          <svg id="copy-icon" class="w-4 h-4 text-teal-700" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+            <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1" />
+          </svg>
+          <span id="copy-label">Copy Portfolio Link</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="border-t border-slate-800/80 py-8 text-xs text-slate-400">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="font-semibold text-slate-300">
+        satajnia · Open Biomimetic Habitat Initiative
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-4 font-mono-tech text-[11px]">
+        <a href="https://satajnia.github.io/Biomimetic-Pod-Habitat-Network---MVP-3D-Simulation/" target="_blank" rel="noopener noreferrer" class="hover:text-teal-300 transition">3D Simulation</a>
+        <span>·</span>
+        <a href="https://satajnia.github.io/Pods1-Technical-Memorandum/" target="_blank" rel="noopener noreferrer" class="hover:text-sky-300 transition">Technical Memo v3.0</a>
+        <span>·</span>
+        <a href="https://satajnia.github.io/pods1-Economical-Memo/" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-300 transition">VPO &amp; Economic Dossier</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const copyBtn = document.getElementById('copy-link-btn');
+      const copyLabel = document.getElementById('copy-label');
+
+      if (copyBtn) {
+        copyBtn.addEventListener('click', () => {
+          const urlToCopy = window.location.href;
+          const tempInput = document.createElement('input');
+          tempInput.value = urlToCopy;
+          document.body.appendChild(tempInput);
+          tempInput.select();
+          tempInput.setSelectionRange(0, 99999);
+
+          try {
+            document.execCommand('copy');
+            copyLabel.textContent = 'Link Copied to Clipboard!';
+            copyBtn.classList.remove('bg-white', 'text-slate-950');
+            copyBtn.classList.add('bg-teal-400', 'text-slate-950');
+            setTimeout(() => {
+              copyLabel.textContent = 'Copy Portfolio Link';
+              copyBtn.classList.remove('bg-teal-400');
+              copyBtn.classList.add('bg-white');
+            }, 2500);
+          } catch (err) {
+            copyLabel.textContent = 'Select URL in Browser Bar';
+          } finally {
+            document.body.removeChild(tempInput);
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
+```
