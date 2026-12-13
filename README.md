@@ -1,2 +1,2 @@
-# pods2
-living bioclimatic pods with very strong normatives
+ 4-biome deployment matrix and a one-click Copy Portfolio Link button
+Can a 12-level resilient habitat achieve net-positive energy, 92% water circularity, Men-Shin seismic isolation, and a 200+ year lifespan—at an affordable social housing (VPO) cost of €215k per unit
